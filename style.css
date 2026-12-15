@@ -707,3 +707,51 @@ footer span,
     min-width: 0;
     display: block;
 }
+/* EDUCATION TIMELINE */
+.education-timeline {
+    position: relative;
+    margin: 30px 0;
+    padding-left: 25px;
+    border-left: 2px solid #c5a98a;
+}
+
+.education-item {
+    position: relative;
+    margin-bottom: 35px;
+    padding: 5px 0 5px 25px;
+}
+
+.education-item::before {
+    content: "";
+    position: absolute;
+    left: -33px;
+    top: 8px;
+    width: 14px;
+    height: 14px;
+    background: #8b6b4f;
+    border: 3px solid #f8f4ed;
+    border-radius: 50%;
+}
+
+.education-year {
+    color: #9a795b;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.education-content h3 {
+    color: #75563e;
+    font-family: Georgia, serif;
+    margin-bottom: 8px;
+}
+
+.education-content p {
+    margin-bottom: 5px;
+    color: #554536;
+}
+
+.education-content span {
+    color: #88745f;
+    font-size: 14px;
+}
