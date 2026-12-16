@@ -237,36 +237,75 @@ a {
 }
 
 .course-card p,
-.topic-card p {
-    color: #76695c;
-    font-size: 14px;
+/* LEARNING THEMES */
+.learning-themes {
+    margin-top: 45px;
 }
 
-.topic-grid,
-.artifact-grid {
+.themes-heading {
+    margin-bottom: 24px;
+}
+
+.themes-heading h3 {
+    color: #594735;
+    margin-bottom: 10px;
+    font-size: 23px;
+}
+
+.themes-heading p:not(.eyebrow) {
+    color: #806f5e;
+    line-height: 1.7;
+    max-width: 650px;
+}
+
+.topic-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    margin-top: 20px;
+    gap: 18px;
 }
 
-.topic-card,
-.artifact-card {
-    padding: 22px;
-    background: #f8f4ed;
-    border: 1px solid #e9dfd2;
-    border-radius: 9px;
+.topic-card {
+    padding: 25px;
+    background: #f5eee5;
+    border: 1px solid #e5d8c8;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.topic-card:hover {
+    background: #eaddce;
+    transform: translateY(-4px);
 }
 
 .topic-card span {
-    color: #a16d42;
-    font-size: 13px;
+    display: block;
+    font-size: 11px;
+    color: #a58a6d;
+    margin-bottom: 14px;
+    letter-spacing: 2px;
 }
 
-.topic-card h3,
-.artifact-card h3 {
-    color: #614833;
-    font-size: 17px;
+.topic-card h3 {
+    color: #594735;
+    margin-bottom: 10px;
+}
+
+.topic-card p {
+    color: #806f5e;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .topic-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .topic-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 .journey-card {
