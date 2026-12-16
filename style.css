@@ -233,10 +233,25 @@ a {
 }
 
 .course-card h3 {
+ .course-card > div:last-child {
+    flex: 1;
+    min-width: 0;
+}
+
+.course-card p {
+    max-width: none;
+    line-height: 1.7;
+}
     margin: 0;
 }
 
-.course-card p,
+.course-card p {
+    color: #76695c;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: none;
+    margin-top: 10px;
+}
 /* CLICKABLE LEARNING THEMES */
 .topic-grid {
     display: grid;
