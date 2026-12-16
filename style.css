@@ -409,21 +409,62 @@ a {
 }
 
 .artifact-grid {
-    grid-template-columns: repeat(2, 1fr);
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 20px;
 }
 
-.artifact-card p,
-.reflection-card p,
-.reference-card p {
-    font-size: 14px;
-    color: #76695c;
+.artifact-card {
+    min-width: 0;
+    padding: 18px;
+    background: #f8f4ed;
+    border: 1px solid #e9dfd2;
+    border-radius: 9px;
 }
 
-.artifact-card a {
-    display: inline-block;
-    margin-top: 10px;
+.artifact-card summary {
+    display: block;
+    cursor: pointer;
+    list-style: none;
+    text-align: left;
 }
 
+.artifact-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.artifact-card summary .small-label {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #a58a6d;
+    margin-bottom: 12px;
+}
+
+.artifact-card summary h3 {
+    display: block;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0 0 12px;
+    color: #614833;
+}
+
+.artifact-card summary p {
+    display: block;
+    font-size: 12px;
+    margin: 0 0 12px;
+}
+
+.artifact-card summary .open-label {
+    display: block;
+    width: fit-content;
+    font-size: 12px;
+    color: #98633b;
+    font-weight: bold;
+    margin-top: 12px;
+    cursor: pointer;
+}
 .reflection-card,
 .reference-card {
     background: #f5efe5;
