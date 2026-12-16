@@ -849,3 +849,41 @@ footer span,
         grid-template-columns: 1fr;
     }
 }
+/* INTERESTS */
+.interests-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.interest-card {
+    padding: 20px;
+    background: #f5eee5;
+    border: 1px solid #e5d8c8;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.interest-card:hover {
+    background: #eaddce;
+    transform: translateY(-4px);
+}
+
+.interest-card span {
+    display: block;
+    font-size: 11px;
+    color: #a58a6d;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.interest-card strong {
+    color: #594735;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .interests-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
